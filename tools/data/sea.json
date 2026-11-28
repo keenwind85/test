@@ -1,0 +1,1026 @@
+[
+  {
+    "id": "greatwhite",
+    "ko": "백상아리",
+    "sci": "Carcharodon carcharias",
+    "measure": "몸길이",
+    "len_cm": 600,
+    "wt_kg": null,
+    "diet": "물고기, 물범, 오징어",
+    "habitat": "시원하거나 따뜻한 바다의 바닷가와 먼 바다",
+    "range": [
+      "전 세계 온대·아열대 바다"
+    ],
+    "fact": "배가 하얀색이라서 '하얀 상어'라는 이름이 붙었어요.",
+    "src": [
+      "https://www.fisheries.noaa.gov/species/white-shark",
+      "https://www.fishbase.se/summary/Carcharodon-carcharias.html"
+    ],
+    "note": "NOAA gives 'up to about 20 ft' (quick facts: 21 ft) as a maximum; FishBase maturity 450-500 cm, so 600 cm is an upper-typical value. Weight only given as a maximum (up to 4,500 lb ≈ 2,000 kg), so wt_kg is null."
+  },
+  {
+    "id": "whaleshark",
+    "ko": "고래상어",
+    "sci": "Rhincodon typus",
+    "measure": "몸길이",
+    "len_cm": 1000,
+    "wt_kg": null,
+    "diet": "플랑크톤, 물고기 알, 작은 물고기",
+    "habitat": "따뜻한 바다의 넓은 바다",
+    "range": [
+      "전 세계 따뜻한 바다"
+    ],
+    "fact": "세상에서 가장 큰 물고기지만 작은 플랑크톤을 먹어요.",
+    "src": [
+      "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/rhincodon-typus/",
+      "https://www.fishbase.se/summary/Rhincodon-typus.html"
+    ],
+    "note": "len_cm = FishBase common length (10 m); maximum about 20 m. Only a maximum weight is published (34 t), so wt_kg is null."
+  },
+  {
+    "id": "hammerhead",
+    "ko": "큰귀상어",
+    "sci": "Sphyrna mokarran",
+    "measure": "몸길이",
+    "len_cm": 370,
+    "wt_kg": 230,
+    "diet": "가오리, 물고기, 게, 오징어",
+    "habitat": "따뜻한 바다의 바닷가와 산호초 근처",
+    "range": [
+      "전 세계 따뜻한 바다"
+    ],
+    "fact": "머리가 망치처럼 생겼고, 모래 속에 숨은 가오리도 찾아내요.",
+    "src": [
+      "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/sphyrna-mokarran/",
+      "https://www.fishbase.se/summary/Sphyrna-mokarran.html"
+    ],
+    "note": "len_cm = FishBase common length (370 cm); max about 610 cm. Weight = Florida Museum average ('over 500 lb / 230 kg')."
+  },
+  {
+    "id": "tigershark",
+    "ko": "뱀상어",
+    "sci": "Galeocerdo cuvier",
+    "measure": "몸길이",
+    "len_cm": 425,
+    "wt_kg": 635,
+    "diet": "바다거북, 물고기, 오징어 등 거의 모든 것",
+    "habitat": "따뜻한 바다의 바닷가와 산호섬 주변",
+    "range": [
+      "전 세계 열대·온대 바다"
+    ],
+    "fact": "몸에 호랑이 같은 줄무늬가 있는데, 어릴 때 더 뚜렷해요.",
+    "src": [
+      "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/galeocerdo-cuvier/",
+      "https://www.fishbase.se/summary/Galeocerdo-cuvier.html"
+    ],
+    "note": ""
+  },
+  {
+    "id": "zebrashark",
+    "ko": "얼룩말상어",
+    "sci": "Stegostoma tigrinum",
+    "measure": "몸길이",
+    "len_cm": 240,
+    "wt_kg": null,
+    "diet": "조개와 고둥, 게, 새우, 작은 물고기",
+    "habitat": "따뜻한 바다의 산호초와 모래 바닥",
+    "range": [
+      "인도양",
+      "서태평양"
+    ],
+    "fact": "어릴 때는 줄무늬가 있다가, 크면 점무늬로 바뀌어요.",
+    "src": [
+      "https://australian.museum/learn/animals/fishes/zebra-shark-stegostoma-fasciatum/",
+      "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/stegostoma-fasciatum/"
+    ],
+    "note": "Formerly Stegostoma fasciatum. Australian Museum: 'at least 2.4 m, possibly up to 3.5 m'; Florida Museum max reported 246 cm. No reliable weight found."
+  },
+  {
+    "id": "manta",
+    "ko": "대왕쥐가오리",
+    "sci": "Mobula birostris",
+    "measure": "날개 너비",
+    "len_cm": 700,
+    "wt_kg": null,
+    "diet": "동물성 플랑크톤",
+    "habitat": "따뜻한 바다의 먼 바다와 산호초 근처",
+    "range": [
+      "전 세계 열대·온대 바다"
+    ],
+    "fact": "세상에서 가장 큰 가오리예요.",
+    "src": [
+      "https://www.fisheries.noaa.gov/species/giant-manta-ray",
+      "https://www.fishbase.se/summary/Mobula-birostris.html"
+    ],
+    "note": "Disc width: NOAA 'up to 26 ft' (~7.9 m) is a maximum; FishBase common width 450 cm, so 700 cm is an upper-typical estimate. Weight only as maximum (NOAA up to 5,300 lb ≈ 2,400 kg). Korean name 대왕쥐가오리 is used, but '만타가오리' is the more familiar popular name."
+  },
+  {
+    "id": "stingray",
+    "ko": "노랑가오리",
+    "sci": "Hemitrygon akajei",
+    "measure": "몸길이(꼬리 포함)",
+    "len_cm": 100,
+    "wt_kg": null,
+    "diet": "작은 물고기, 게, 새우",
+    "habitat": "얕은 바다의 모래·진흙 바닥",
+    "range": [
+      "한국 바다",
+      "일본",
+      "중국"
+    ],
+    "fact": "몸 아래쪽 배가 주황빛을 띠어요.",
+    "src": [
+      "https://www.fishbase.se/summary/Hemitrygon-akajei.html"
+    ],
+    "note": "len_cm = FishBase common total length incl. tail (100 cm; max 200 cm). Max weight 10.7 kg only. FishBase range says 'central China to northern Japan' without naming Korea explicitly; Korean occurrence is from general knowledge."
+  },
+  {
+    "id": "bluewhale",
+    "ko": "대왕고래",
+    "sci": "Balaenoptera musculus",
+    "measure": "몸길이",
+    "len_cm": 2700,
+    "wt_kg": null,
+    "diet": "크릴",
+    "habitat": "넓은 바다(여름에는 차가운 바다에서 먹이를 먹어요)",
+    "range": [
+      "전 세계 바다(북극해 제외)"
+    ],
+    "fact": "지금까지 지구에 살았던 동물 중에서 가장 커요.",
+    "src": [
+      "https://www.fisheries.noaa.gov/species/blue-whale"
+    ],
+    "note": "Korean name corrected: standard name is 대왕고래 (also 흰긴수염고래); '흰수염고래' is non-standard. NOAA: N. Atlantic/N. Pacific up to ~90 ft (27 m), Antarctic up to ~110 ft (33.5 m). Weights given only as 'over 100,000 lb' / 'more than 330,000 lb', so wt_kg null."
+  },
+  {
+    "id": "humpback",
+    "ko": "혹등고래",
+    "sci": "Megaptera novaeangliae",
+    "measure": "몸길이",
+    "len_cm": 1800,
+    "wt_kg": null,
+    "diet": "크릴과 작은 물고기",
+    "habitat": "여름에는 차가운 바다, 겨울에는 따뜻한 바다",
+    "range": [
+      "전 세계 바다"
+    ],
+    "fact": "공기 방울로 그물을 만들어 물고기를 모아서 먹어요.",
+    "src": [
+      "https://www.fisheries.noaa.gov/species/humpback-whale"
+    ],
+    "note": "NOAA 'up to about 60 ft' (18 m) is a maximum; typical adults are somewhat smaller. Weight only as maximum (up to about 40 tons), so wt_kg null."
+  },
+  {
+    "id": "spermwhale",
+    "ko": "향유고래",
+    "sci": "Physeter macrocephalus",
+    "measure": "몸길이",
+    "len_cm": 1600,
+    "wt_kg": 41000,
+    "diet": "오징어, 물고기, 상어, 가오리",
+    "habitat": "깊은 바다",
+    "range": [
+      "전 세계 깊은 바다"
+    ],
+    "fact": "머리가 몸의 3분의 1이나 될 만큼 커요.",
+    "src": [
+      "https://www.fisheries.noaa.gov/species/sperm-whale"
+    ],
+    "note": "Values are for adult males (NOAA: 40 ft females to 52 ft males; 15 tons females to 45 tons males). 45 US tons ≈ 41,000 kg."
+  },
+  {
+    "id": "orca",
+    "ko": "범고래",
+    "sci": "Orcinus orca",
+    "measure": "몸길이",
+    "len_cm": 800,
+    "wt_kg": null,
+    "diet": "물고기, 물범, 오징어",
+    "habitat": "전 세계 바다, 특히 차가운 바다",
+    "range": [
+      "전 세계 바다",
+      "남극 바다",
+      "북태평양"
+    ],
+    "fact": "가족끼리 무리를 지어 함께 살아요.",
+    "src": [
+      "https://www.fisheries.noaa.gov/species/killer-whale",
+      "https://www.sealifebase.se/summary/Orcinus-orca.html"
+    ],
+    "note": "NOAA 'up to 32 ft' (9.8 m) is a maximum; SeaLifeBase maturity 570-660 cm, so 800 cm is an estimate of upper-typical size (males). Weight only as maximum (up to 11 tons), so wt_kg null."
+  },
+  {
+    "id": "dolphin",
+    "ko": "남방큰돌고래",
+    "sci": "Tursiops aduncus",
+    "measure": "몸길이",
+    "len_cm": 260,
+    "wt_kg": null,
+    "diet": "물고기, 오징어, 문어",
+    "habitat": "따뜻한 바다의 얕은 바닷가",
+    "range": [
+      "인도양",
+      "서태평양",
+      "제주도 바다"
+    ],
+    "fact": "우리나라에서는 제주도 바닷가에서만 살아요.",
+    "src": [
+      "https://www.sealifebase.se/summary/Tursiops-aduncus.html",
+      "https://m.seoul.co.kr/news/2024/10/28/20241028500018"
+    ],
+    "note": "SeaLifeBase max body length 270 cm (maturity 208-220 cm); 260 cm is an estimate of upper-typical size. Max weight 230 kg only. 'Only around Jeju in Korea' is from Korean news reports citing the Ministry of Oceans and Fisheries (seoul.co.kr); no official MOF page could be opened."
+  },
+  {
+    "id": "porpoise",
+    "ko": "상괭이",
+    "sci": "Neophocaena asiaeorientalis",
+    "measure": "몸길이",
+    "len_cm": 190,
+    "wt_kg": 45,
+    "diet": "작은 물고기, 오징어, 새우",
+    "habitat": "얕은 바닷가와 강 하구",
+    "range": [
+      "한국 서해·남해",
+      "중국",
+      "일본"
+    ],
+    "fact": "등에 지느러미가 없고, 머리가 동글동글해요.",
+    "src": [
+      "https://animaldiversity.org/accounts/Neophocaena_phocaenoides/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6971535",
+      "https://www.sealifebase.se/summary/Neophocaena-asiaeorientalis.html"
+    ],
+    "note": "Korean population is the East Asian finless porpoise, N. asiaeorientalis sunameri (some authors split it as N. sunameri). Size/weight from ADW's older lumped finless-porpoise account (150-190 cm, 30-45 kg) and Yellow Sea specimens (adult male 191.6 cm). Korean government pages could not be opened."
+  },
+  {
+    "id": "spottedseal",
+    "ko": "점박이물범",
+    "sci": "Phoca largha",
+    "measure": "몸길이",
+    "len_cm": 168,
+    "wt_kg": 113,
+    "diet": "물고기, 새우·게, 오징어",
+    "habitat": "차가운 바다의 떠다니는 얼음 위와 바닷가",
+    "range": [
+      "북태평양",
+      "베링해",
+      "한국 서해"
+    ],
+    "fact": "회색 몸에 까만 점무늬가 촘촘히 있어요.",
+    "src": [
+      "https://www.fisheries.noaa.gov/species/spotted-seal"
+    ],
+    "note": "NOAA: average adult length 4.5-5.5 ft, weight 140-250 lb (upper values used). NOAA says range extends 'into the Yellow Sea'."
+  },
+  {
+    "id": "sealion",
+    "ko": "캘리포니아바다사자",
+    "sci": "Zalophus californianus",
+    "measure": "몸길이",
+    "len_cm": 229,
+    "wt_kg": 318,
+    "diet": "오징어, 멸치, 고등어, 정어리",
+    "habitat": "바닷가 모래사장과 바위",
+    "range": [
+      "북아메리카 서쪽 바다"
+    ],
+    "fact": "수컷은 개처럼 멍멍 짖으면서 이야기해요.",
+    "src": [
+      "https://www.fisheries.noaa.gov/species/california-sea-lion"
+    ],
+    "note": "Upper values are adult males (NOAA: 6 ft females to 7.5 ft males; 240 lb to 700 lb)."
+  },
+  {
+    "id": "seaotter",
+    "ko": "해달",
+    "sci": "Enhydra lutris",
+    "measure": "몸길이",
+    "len_cm": 120,
+    "wt_kg": 32,
+    "diet": "성게, 게, 조개, 전복",
+    "habitat": "차가운 바다의 켈프(큰 바다풀) 숲과 얕은 바닷가",
+    "range": [
+      "북태평양 바닷가",
+      "알래스카",
+      "러시아·일본 북쪽"
+    ],
+    "fact": "세상에서 털이 가장 빽빽한 동물이에요.",
+    "src": [
+      "https://www.montereybayaquarium.org/animals/animals-a-to-z/sea-otter",
+      "https://www.sealifebase.se/summary/Enhydra-lutris.html"
+    ],
+    "note": "Monterey Bay Aquarium values are for southern sea otters (up to 1.2 m; females 23 kg, males 32 kg); northern sea otters are larger (SeaLifeBase max 148 cm, 45 kg). Monterey page fetched via WebFetch (curl was blocked)."
+  },
+  {
+    "id": "clownfish",
+    "ko": "흰동가리",
+    "sci": "Amphiprion ocellaris",
+    "measure": "몸길이",
+    "len_cm": 11,
+    "wt_kg": null,
+    "diet": "동물성 플랑크톤, 해조류",
+    "habitat": "따뜻한 바다 산호초의 말미잘 속",
+    "range": [
+      "동남아시아",
+      "호주 북서부",
+      "대만·오키나와"
+    ],
+    "fact": "독이 있는 말미잘 촉수 사이에서 안전하게 살아요.",
+    "src": [
+      "https://www.fishbase.se/summary/Amphiprion-ocellaris.html"
+    ],
+    "note": "Name check: in Korean fish checklists 흰동가리 is the name of Amphiprion clarkii (the species living around Jeju); A. ocellaris is popularly called 흰동가리/'니모' but a separate formal Korean name could not be verified. 11 cm is FishBase max length (typical adults ~8 cm, unverified). Diet not stated on the FishBase page (general knowledge)."
+  },
+  {
+    "id": "bluetang",
+    "ko": "남양쥐돔",
+    "sci": "Paracanthurus hepatus",
+    "measure": "몸길이",
+    "len_cm": 31,
+    "wt_kg": null,
+    "diet": "동물성 플랑크톤, 가끔 해조류",
+    "habitat": "따뜻한 바다의 맑은 산호초",
+    "range": [
+      "인도양",
+      "태평양 열대 바다",
+      "일본 남부"
+    ],
+    "fact": "놀라면 산호 가지 사이로 쏙 숨어요.",
+    "src": [
+      "https://www.fishbase.se/summary/Paracanthurus-hepatus.html"
+    ],
+    "note": "Korean name corrected: 블루탱 is a trade name; the Korean standard name is 남양쥐돔 (please double-check). 31 cm is FishBase maximum; typical adults are smaller (no typical value found). The hiding behaviour is described for juveniles/subadults."
+  },
+  {
+    "id": "puffer",
+    "ko": "자주복",
+    "sci": "Takifugu rubripes",
+    "measure": "몸길이",
+    "len_cm": 40,
+    "wt_kg": null,
+    "diet": "새우, 게, 조개, 작은 물고기",
+    "habitat": "바닷가 얕은 바다와 강 하구",
+    "range": [
+      "한국 서해·남해",
+      "일본",
+      "중국"
+    ],
+    "fact": "가슴지느러미 뒤에 하얀 테두리를 두른 까만 점이 있어요.",
+    "src": [
+      "https://www.fishbase.se/summary/Takifugu-rubripes.html"
+    ],
+    "note": "len_cm = FishBase common length (40 cm; max 80 cm). Diet not stated on the FishBase page (general knowledge). Liver and ovaries are very poisonous (not mentioned in the child fact)."
+  },
+  {
+    "id": "sunfish",
+    "ko": "개복치",
+    "sci": "Mola mola",
+    "measure": "몸길이",
+    "len_cm": 180,
+    "wt_kg": null,
+    "diet": "해파리 같은 말랑한 플랑크톤",
+    "habitat": "따뜻하거나 온화한 넓은 바다",
+    "range": [
+      "전 세계 열대·온대 바다"
+    ],
+    "fact": "뼈가 있는 물고기 중에서 가장 큰 물고기예요.",
+    "src": [
+      "https://animaldiversity.org/accounts/Mola_mola/",
+      "https://www.fishbase.se/summary/Mola-mola.html"
+    ],
+    "note": "Typical adult size not verified: 180 cm is a best estimate. ADW max 3.1 m / 2,235 kg; FishBase max 333 cm / 1.3 t. Note: some recent records for 'heaviest bony fish' belong to the related Mola alexandrini."
+  },
+  {
+    "id": "tuna",
+    "ko": "태평양참다랑어",
+    "sci": "Thunnus orientalis",
+    "measure": "몸길이",
+    "len_cm": 150,
+    "wt_kg": 60,
+    "diet": "오징어, 정어리, 멸치 같은 물고기",
+    "habitat": "넓은 바다(주로 온대 바다)",
+    "range": [
+      "북태평양",
+      "한국 바다",
+      "일본"
+    ],
+    "fact": "태평양을 가로질러 아주 먼 길을 헤엄쳐 가요.",
+    "src": [
+      "https://www.fisheries.noaa.gov/species/pacific-bluefin-tuna",
+      "https://www.fishbase.se/summary/Thunnus-orientalis.html"
+    ],
+    "note": "NOAA: adults approx. 1.5 m and 60 kg (max 3 m, 450 kg). FishBase gives a larger common fork length (200 cm)."
+  },
+  {
+    "id": "sailfish",
+    "ko": "돛새치",
+    "sci": "Istiophorus platypterus",
+    "measure": "몸길이",
+    "len_cm": 270,
+    "wt_kg": null,
+    "diet": "물고기, 오징어",
+    "habitat": "따뜻한 바다의 넓은 바다 위쪽",
+    "range": [
+      "인도양",
+      "태평양 따뜻한 바다"
+    ],
+    "fact": "등에 몸보다 높은 돛 같은 지느러미가 있어요.",
+    "src": [
+      "https://www.fishbase.se/summary/Istiophorus-platypterus.html",
+      "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/istiophorus-platypterus/"
+    ],
+    "note": "len_cm = FishBase common total length (Indo-Pacific) incl. bill; Florida Museum gives smaller typical sizes off Florida (173-229 cm). FishBase treats the Atlantic sailfish as I. albicans; some authors recognize one worldwide species. Max weight ~100 kg only."
+  },
+  {
+    "id": "seahorse",
+    "ko": "복해마",
+    "sci": "Hippocampus kuda",
+    "measure": "몸길이",
+    "len_cm": 30,
+    "wt_kg": null,
+    "diet": "동물성 플랑크톤",
+    "habitat": "따뜻한 바다의 바다풀 숲과 강 하구",
+    "range": [
+      "인도양",
+      "태평양 따뜻한 바다"
+    ],
+    "fact": "아빠 해마가 몸에 있는 주머니에 알을 품어요.",
+    "src": [
+      "https://www.fishbase.se/summary/Hippocampus-kuda.html"
+    ],
+    "note": "30 cm is FishBase maximum length; typical adults are smaller (typical value not found)."
+  },
+  {
+    "id": "flounder",
+    "ko": "넙치",
+    "sci": "Paralichthys olivaceus",
+    "measure": "몸길이",
+    "len_cm": 80,
+    "wt_kg": null,
+    "diet": "작은 물고기, 새우, 오징어",
+    "habitat": "바닷가 바다의 모래·진흙 바닥",
+    "range": [
+      "한국 바다",
+      "일본",
+      "중국"
+    ],
+    "fact": "몸이 납작해서 바다 바닥에 딱 붙어 살아요.",
+    "src": [
+      "https://www.fishbase.se/summary/Paralichthys-olivaceus.html"
+    ],
+    "note": "Typical size not verified: 80 cm is a best estimate (FishBase max 103 cm, 9.1 kg). Diet not stated on the FishBase page (general knowledge). Also called 광어."
+  },
+  {
+    "id": "lionfish",
+    "ko": "쏠배감펭",
+    "sci": "Pterois lunulata",
+    "measure": "몸길이",
+    "len_cm": 25,
+    "wt_kg": null,
+    "diet": "물고기, 새우·게",
+    "habitat": "따뜻한 바다의 바위와 산호초",
+    "range": [
+      "한국 남해·제주",
+      "일본 남부",
+      "인도·태평양"
+    ],
+    "fact": "지느러미 가시에 독이 있어서 만지면 안 돼요.",
+    "src": [
+      "https://www.fishbase.se/summary/Pterois-lunulata.html"
+    ],
+    "note": "Chose P. lunulata (the species named 쏠배감펭 in Korea), not P. volitans. Some authors treat P. lunulata as a synonym of P. russelii. len_cm = FishBase common length (max 35 cm). Korean occurrence from general knowledge (FishBase says 'southern Japan southwards')."
+  },
+  {
+    "id": "moray",
+    "ko": "곰치",
+    "sci": "Gymnothorax kidako",
+    "measure": "몸길이",
+    "len_cm": 90,
+    "wt_kg": null,
+    "diet": "물고기, 문어, 게",
+    "habitat": "따뜻한 바다의 얕은 바위 틈",
+    "range": [
+      "한국 남해·제주",
+      "일본",
+      "대만"
+    ],
+    "fact": "얕은 바다의 바위 틈에 숨어 살아요.",
+    "src": [
+      "https://www.fishbase.se/summary/Gymnothorax-kidako.html"
+    ],
+    "note": "90 cm is close to FishBase max (91.5 cm SL); typical size not verified. Diet not stated on FishBase page (general knowledge). In some Korean markets '곰치' also refers to a different fish (꼼치/미거지, snailfish)."
+  },
+  {
+    "id": "flyingfish",
+    "ko": "날치",
+    "sci": "Cypselurus agoo",
+    "measure": "몸길이",
+    "len_cm": 35,
+    "wt_kg": null,
+    "diet": "플랑크톤, 작은 갑각류",
+    "habitat": "따뜻한 바다의 물 위쪽",
+    "range": [
+      "한국 남해·제주",
+      "일본 남부",
+      "대만"
+    ],
+    "fact": "물 위로 뛰어올라 날개 같은 지느러미를 펴고 멀리 날아가요.",
+    "src": [
+      "https://www.fishbase.se/summary/Cypselurus-agoo.html",
+      "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Fish/Flying-Fish"
+    ],
+    "note": "35 cm is FishBase max (SL) for this species; NWF gives 17-30 cm average for flying fish in general. Diet and gliding fact are from NWF's general flying-fish page. FishBase lists southern Japan and Taiwan; Korean occurrence from general knowledge."
+  },
+  {
+    "id": "anglerfish",
+    "ko": "아귀",
+    "sci": "Lophius litulon",
+    "measure": "몸길이",
+    "len_cm": 100,
+    "wt_kg": null,
+    "diet": "물고기, 크릴, 새우",
+    "habitat": "깊은 바다의 모래·진흙 바닥",
+    "range": [
+      "한국 바다",
+      "일본",
+      "중국 황해·동중국해"
+    ],
+    "fact": "머리 위의 낚싯대 같은 가시로 물고기를 꾀어요.",
+    "src": [
+      "https://www.fishbase.se/summary/Lophius-litulon.html"
+    ],
+    "note": "Typical size not verified: 100 cm is a best estimate (FishBase max 150 cm SL; maturity 39-63 cm). The 'fishing rod' lure fact is general anglerfish knowledge, not stated on the FishBase page."
+  },
+  {
+    "id": "octopus",
+    "ko": "대문어",
+    "sci": "Enteroctopus dofleini",
+    "measure": "팔을 편 너비",
+    "len_cm": 400,
+    "wt_kg": 10,
+    "diet": "게, 조개, 바닷가재",
+    "habitat": "차가운 바다의 바위 틈과 굴",
+    "range": [
+      "북태평양",
+      "한국 동해",
+      "일본·알래스카"
+    ],
+    "fact": "팔에 빨판이 2,000개도 넘게 있어요.",
+    "src": [
+      "https://www.montereybayaquarium.org/animals/animals-a-to-z/giant-pacific-octopus",
+      "https://www.sealifebase.se/summary/Enteroctopus-dofleini.html"
+    ],
+    "note": "Measure is arm span (Monterey: at least 2 m, often over 4 m). Weight = upper SeaLifeBase common weight (2-10 kg); Monterey says full-grown adults can top 50 lb (23 kg). Monterey page fetched via WebFetch."
+  },
+  {
+    "id": "giantsquid",
+    "ko": "대왕오징어",
+    "sci": "Architeuthis dux",
+    "measure": "몸길이(긴 팔 포함)",
+    "len_cm": 1000,
+    "wt_kg": null,
+    "diet": "물고기, 오징어",
+    "habitat": "아주 깊은 바다",
+    "range": [
+      "전 세계 깊은 바다"
+    ],
+    "fact": "아주 깊은 바다에 살아서 살아 있는 모습을 보기 어려워요.",
+    "src": [
+      "https://www.nhm.ac.uk/discover/giant-squid.html",
+      "https://www.sealifebase.se/summary/Architeuthis-dux.html"
+    ],
+    "note": "Size uncertain: NHM London's near-complete specimen is 8.62 m; often-cited maxima are ~12-13 m (SeaLifeBase's 20 m is likely exaggerated). Smithsonian pages (eye size) were blocked. Diet not verified (general knowledge)."
+  },
+  {
+    "id": "cuttlefish",
+    "ko": "참갑오징어",
+    "sci": "Sepia esculenta",
+    "measure": "몸통 길이",
+    "len_cm": 18,
+    "wt_kg": null,
+    "diet": "새우, 게, 작은 물고기",
+    "habitat": "바닷가 바다의 바닥 근처",
+    "range": [
+      "한국 바다",
+      "중국",
+      "일본·필리핀"
+    ],
+    "fact": "가끔 모래 속에 몸을 숨기기도 해요.",
+    "src": [
+      "https://www.sealifebase.se/summary/Sepia-esculenta.html"
+    ],
+    "note": "Mantle length max 18 cm (SeaLifeBase); max weight 600 g only. Diet not verified (general knowledge). SeaLifeBase range does not name Korea explicitly."
+  },
+  {
+    "id": "nautilus",
+    "ko": "앵무조개",
+    "sci": "Nautilus pompilius",
+    "measure": "껍데기 지름",
+    "len_cm": 23,
+    "wt_kg": 0.9,
+    "diet": "죽은 동물, 새우와 게",
+    "habitat": "따뜻한 바다 산호초 절벽의 깊은 곳",
+    "range": [
+      "서태평양",
+      "인도양"
+    ],
+    "fact": "촉수가 90개도 넘게 있어요.",
+    "src": [
+      "https://www.fisheries.noaa.gov/species/chambered-nautilus",
+      "https://www.sealifebase.se/summary/Nautilus-pompilius.html"
+    ],
+    "note": "NOAA: shell typically 5-9 in (23 cm) at maturity; weight 'at least 2 lb' (0.9 kg). Diet not stated on NOAA page (general knowledge: scavenger)."
+  },
+  {
+    "id": "blueringed",
+    "ko": "파란고리문어",
+    "sci": "Hapalochlaena lunulata",
+    "measure": "몸길이(팔 포함)",
+    "len_cm": 12,
+    "wt_kg": null,
+    "diet": "게, 새우",
+    "habitat": "따뜻한 바다의 얕은 산호초와 바위",
+    "range": [
+      "인도·서태평양",
+      "호주 북부",
+      "필리핀·인도네시아"
+    ],
+    "fact": "몸의 파란 고리 무늬는 '가까이 오지 마!' 하는 신호예요.",
+    "src": [
+      "https://www.sealifebase.se/summary/Hapalochlaena-lunulata.html"
+    ],
+    "note": "12 cm total length incl. arms (mantle ~5 cm). Diet not verified (general knowledge). Very venomous - should never be touched."
+  },
+  {
+    "id": "bluedragon",
+    "ko": "푸른갯민숭달팽이",
+    "sci": "Glaucus atlanticus",
+    "measure": "몸길이",
+    "len_cm": 4,
+    "wt_kg": null,
+    "diet": "작은부레관해파리 같은 떠다니는 해파리 친구들",
+    "habitat": "따뜻한 바다의 물 위",
+    "range": [
+      "전 세계 따뜻한 바다"
+    ],
+    "fact": "공기 방울을 삼켜서 물 위에 거꾸로 둥둥 떠다녀요.",
+    "src": [
+      "https://www.sealifebase.se/summary/Glaucus-atlanticus.html"
+    ],
+    "note": "Korean name not verified in an official checklist (also called '블루드래곤'). Can sting people because it stores the stinging cells of its prey."
+  },
+  {
+    "id": "snowcrab",
+    "ko": "대게",
+    "sci": "Chionoecetes opilio",
+    "measure": "등딱지 너비",
+    "len_cm": 15,
+    "wt_kg": null,
+    "diet": "바닥 진흙 속 작은 동물",
+    "habitat": "차가운 바다의 모래·진흙 바닥",
+    "range": [
+      "한국 동해",
+      "일본",
+      "알래스카"
+    ],
+    "fact": "수컷이 암컷보다 훨씬 커요.",
+    "src": [
+      "https://www.fisheries.noaa.gov/species/alaska-snow-crab",
+      "https://www.sealifebase.se/summary/Chionoecetes-opilio.html"
+    ],
+    "note": "NOAA: males up to 6 in (15 cm) shell width, females seldom over 3 in. SeaLifeBase max 13.7 cm, 864 g."
+  },
+  {
+    "id": "bluecrab",
+    "ko": "꽃게",
+    "sci": "Portunus trituberculatus",
+    "measure": "등딱지 너비",
+    "len_cm": 16,
+    "wt_kg": null,
+    "diet": "조개, 게·새우, 물고기, 오징어",
+    "habitat": "얕은 바다의 모래·진흙 바닥",
+    "range": [
+      "한국 서해",
+      "중국",
+      "일본"
+    ],
+    "fact": "등딱지 양옆에 뾰족한 가시가 줄지어 있어요.",
+    "src": [
+      "https://www.sealifebase.se/summary/Portunus-trituberculatus.html"
+    ],
+    "note": "SeaLifeBase max carapace width 15.9 cm (other sources often say ~15-20 cm). SeaLifeBase's distribution text does not mention Korea, though the Yellow Sea is a main fishing ground (general knowledge)."
+  },
+  {
+    "id": "lobster",
+    "ko": "아메리카바닷가재",
+    "sci": "Homarus americanus",
+    "measure": "몸길이",
+    "len_cm": 25,
+    "wt_kg": null,
+    "diet": "게, 조개, 성게, 불가사리, 물고기",
+    "habitat": "차가운 바다 바닥의 바위 틈과 굴",
+    "range": [
+      "북대서양 서쪽(캐나다·미국)"
+    ],
+    "fact": "살아 있을 때는 빨간색이 아니라 초록빛 갈색이에요.",
+    "src": [
+      "https://www.fisheries.noaa.gov/species/american-lobster",
+      "https://www.sealifebase.se/summary/Homarus-americanus.html"
+    ],
+    "note": "len_cm = SeaLifeBase common length (25 cm). NOAA gives only max weight (up to 44 lb ≈ 20 kg)."
+  },
+  {
+    "id": "hermitcrab",
+    "ko": "참집게",
+    "sci": "Pagurus filholi",
+    "measure": "몸길이",
+    "len_cm": 3,
+    "wt_kg": null,
+    "diet": "바닥의 찌꺼기, 해조류",
+    "habitat": "바닷가 바위와 갯바위 웅덩이",
+    "range": [
+      "한국 바닷가",
+      "일본",
+      "중국·홍콩"
+    ],
+    "fact": "빈 고둥 껍데기를 집으로 삼아 들어가 살아요.",
+    "src": [
+      "https://www.sealifebase.se/summary/Pagurus-filholi.html"
+    ],
+    "note": "No size found in a reliable source: 3 cm is a rough estimate. Diet not verified. The shell-home fact is general hermit-crab knowledge. 소라게 is the general popular word; 참집게 is the species name (not verified in an official checklist)."
+  },
+  {
+    "id": "krill",
+    "ko": "남극크릴",
+    "sci": "Euphausia superba",
+    "measure": "몸길이",
+    "len_cm": 6,
+    "wt_kg": 0.001,
+    "diet": "식물성 플랑크톤",
+    "habitat": "남극의 차가운 바다",
+    "range": [
+      "남극 바다"
+    ],
+    "fact": "고래와 물범, 바닷새가 크릴을 먹고 살아요.",
+    "src": [
+      "https://www.antarctica.gov.au/about-antarctica/animals/krill/"
+    ],
+    "note": "Australian Antarctic Division: adults about 6 cm, weigh 'over one gram'. (SeaLifeBase lists max 3 cm, which looks too small.)"
+  },
+  {
+    "id": "mantisshrimp",
+    "ko": "공작갯가재",
+    "sci": "Odontodactylus scyllarus",
+    "measure": "몸길이",
+    "len_cm": 17,
+    "wt_kg": null,
+    "diet": "게, 조개, 고둥처럼 껍데기가 딱딱한 동물",
+    "habitat": "따뜻한 바다 산호초 근처의 굴",
+    "range": [
+      "인도·서태평양"
+    ],
+    "fact": "망치 같은 앞다리로 딱딱한 껍데기를 깨뜨려요.",
+    "src": [
+      "https://www.sealifebase.se/summary/Odontodactylus-scyllarus.html"
+    ],
+    "note": "17 cm is SeaLifeBase maximum; typical size not found."
+  },
+  {
+    "id": "spidercrab",
+    "ko": "키다리게",
+    "sci": "Macrocheira kaempferi",
+    "measure": "등딱지 너비",
+    "len_cm": 30,
+    "wt_kg": null,
+    "diet": "바닥의 작은 동물과 죽은 동물",
+    "habitat": "깊은 바다 바닥",
+    "range": [
+      "일본",
+      "대만"
+    ],
+    "fact": "세상에서 가장 큰 게라서, 다리를 펴면 어른 키보다 훨씬 길어요.",
+    "src": [
+      "https://www.sealifebase.se/summary/Macrocheira-kaempferi.html"
+    ],
+    "note": "SeaLifeBase: carapace width to 30 cm, leg span up to 3.7 m, may exceed 13.6 kg (records only). Diet not verified. Korean name 키다리게 (also 일본키다리게?) not checked against an official list."
+  },
+  {
+    "id": "moonjelly",
+    "ko": "보름달물해파리",
+    "sci": "Aurelia coerulea",
+    "measure": "지름",
+    "len_cm": 21,
+    "wt_kg": null,
+    "diet": "동물성 플랑크톤",
+    "habitat": "바닷가 가까운 바다와 항구",
+    "range": [
+      "한국 바다",
+      "일본",
+      "중국"
+    ],
+    "fact": "몸의 거의 전부가 물로 되어 있어요.",
+    "src": [
+      "https://www.sealifebase.se/summary/Aurelia-coerulea.html",
+      "https://oceanservice.noaa.gov/facts/jellyfish.html"
+    ],
+    "note": "21 cm = SeaLifeBase max bell diameter; Korean sources often cite ~15-30 cm but none could be opened. The '95% water' fact is NOAA's general jellyfish fact. Diet: from Monterey's Aurelia page (a related species)."
+  },
+  {
+    "id": "manowar",
+    "ko": "작은부레관해파리",
+    "sci": "Physalia physalis",
+    "measure": "촉수 길이",
+    "len_cm": 1000,
+    "wt_kg": null,
+    "diet": "작은 물고기, 새우 같은 작은 동물",
+    "habitat": "따뜻한 바다의 물 위(바람 따라 떠다님)",
+    "range": [
+      "대서양",
+      "태평양 따뜻한 바다"
+    ],
+    "fact": "해파리처럼 보이지만 작은 생물들이 모여 한 몸처럼 살아요.",
+    "src": [
+      "https://oceanservice.noaa.gov/facts/portuguese-man-o-war.html",
+      "https://www.sealifebase.se/summary/Physalia-physalis.html"
+    ],
+    "note": "Measure is tentacle length (NOAA: average 10 m, up to 30 m); the float itself rises up to 6 in above water. Stings are painful - do not touch, even on the beach."
+  },
+  {
+    "id": "seastar",
+    "ko": "아무르불가사리",
+    "sci": "Asterias amurensis",
+    "measure": "지름",
+    "len_cm": 40,
+    "wt_kg": null,
+    "diet": "홍합, 가리비, 조개, 고둥, 게",
+    "habitat": "차가운 바다의 바닷가 바닥",
+    "range": [
+      "한국 바다",
+      "일본·러시아",
+      "북태평양"
+    ],
+    "fact": "팔 다섯 개로 조개껍데기를 벌려서 먹어요.",
+    "src": [
+      "https://animaldiversity.org/accounts/Asterias_amurensis/",
+      "https://www.sealifebase.se/summary/Asterias-amurensis.html"
+    ],
+    "note": "Max diameter 50 cm (ADW, SeaLifeBase); 40 cm is an estimate of upper-typical size. Introduced pest in Australia (not listed in range)."
+  },
+  {
+    "id": "urchin",
+    "ko": "보라성게",
+    "sci": "Heliocidaris crassispina",
+    "measure": "지름(껍데기)",
+    "len_cm": 7.7,
+    "wt_kg": null,
+    "diet": "해조류",
+    "habitat": "얕은 바다의 바위 틈",
+    "range": [
+      "한국 남해·동해",
+      "일본",
+      "중국·홍콩"
+    ],
+    "fact": "바위 틈에 모여 살면서 바다풀을 먹어요.",
+    "src": [
+      "https://www.sealifebase.se/summary/Heliocidaris-crassispina.html"
+    ],
+    "note": "7.7 cm = SeaLifeBase max test diameter (spines not included). SeaLifeBase range text says only Hong Kong; Korean/Japanese occurrence from general knowledge."
+  },
+  {
+    "id": "seacucumber",
+    "ko": "돌기해삼",
+    "sci": "Apostichopus japonicus",
+    "measure": "몸길이",
+    "len_cm": 30,
+    "wt_kg": null,
+    "diet": "바닥 모래·진흙 속 작은 먹이",
+    "habitat": "얕은 바다 바닥(모래, 자갈, 바위)",
+    "range": [
+      "한국 바다",
+      "일본",
+      "중국·러시아"
+    ],
+    "fact": "빨간색, 초록색, 검은색 해삼이 있어요.",
+    "src": [
+      "https://www.sealifebase.se/summary/Apostichopus-japonicus.html"
+    ],
+    "note": "30 cm = SeaLifeBase max length; typical size not found."
+  },
+  {
+    "id": "anemone",
+    "ko": "말미잘",
+    "sci": "Heteractis magnifica",
+    "measure": "지름",
+    "len_cm": 50,
+    "wt_kg": null,
+    "diet": "작은 물고기, 새우, 플랑크톤",
+    "habitat": "따뜻한 바다의 햇빛 드는 얕은 산호초",
+    "range": [
+      "인도양",
+      "태평양 열대 바다"
+    ],
+    "fact": "흰동가리와 함께 살며 서로 도와줘요.",
+    "src": [
+      "https://animaldiversity.org/accounts/Heteractis_magnifica/",
+      "https://www.sealifebase.se/summary/Heteractis-magnifica.html"
+    ],
+    "note": "No established Korean species name found ('큰말미잘' not verified), so the generic 말미잘 is used. ADW: oral disc typically 30-50 cm, up to 1 m. Recent revision may move it to Radianthus magnifica (not verified)."
+  },
+  {
+    "id": "coral",
+    "ko": "사슴뿔산호",
+    "sci": "Acropora cervicornis",
+    "measure": "지름(무리)",
+    "len_cm": 180,
+    "wt_kg": null,
+    "diet": "몸속 작은 조류가 만든 양분, 플랑크톤",
+    "habitat": "따뜻하고 맑은 얕은 바다의 산호초",
+    "range": [
+      "카리브해",
+      "바하마",
+      "미국 플로리다"
+    ],
+    "fact": "사슴뿔처럼 생긴 가지를 가지고 있어요.",
+    "src": [
+      "https://www.fisheries.noaa.gov/species/staghorn-coral"
+    ],
+    "note": "Size is for a colony: NOAA says at least 6 ft (1.8 m) across and 4 ft high (quick facts: up to 8 ft). Korean name is a translation; not verified in an official list."
+  },
+  {
+    "id": "greenturtle",
+    "ko": "푸른바다거북",
+    "sci": "Chelonia mydas",
+    "measure": "몸길이",
+    "len_cm": 120,
+    "wt_kg": 159,
+    "diet": "해초와 바다풀",
+    "habitat": "따뜻한 바닷가와 해초밭",
+    "range": [
+      "전 세계 열대·아열대 바다"
+    ],
+    "fact": "어른이 되면 주로 해초와 바다풀을 먹어요.",
+    "src": [
+      "https://www.fisheries.noaa.gov/species/green-turtle"
+    ],
+    "note": "NOAA: typical adult 3-4 ft, 300-350 lb (upper values used)."
+  },
+  {
+    "id": "leatherback",
+    "ko": "장수거북",
+    "sci": "Dermochelys coriacea",
+    "measure": "몸길이",
+    "len_cm": 180,
+    "wt_kg": 454,
+    "diet": "해파리",
+    "habitat": "넓은 바다(알은 따뜻한 바닷가에 낳아요)",
+    "range": [
+      "전 세계 바다"
+    ],
+    "fact": "세상에서 가장 큰 거북이고, 등에 딱딱한 껍데기 대신 가죽 같은 피부가 있어요.",
+    "src": [
+      "https://www.fisheries.noaa.gov/species/leatherback-turtle",
+      "https://www.sealifebase.se/summary/Dermochelys-coriacea.html"
+    ],
+    "note": "NOAA: adults 5-6 ft, 750-1,000 lb (upper values used)."
+  },
+  {
+    "id": "emperorpenguin",
+    "ko": "황제펭귄",
+    "sci": "Aptenodytes forsteri",
+    "measure": "키",
+    "len_cm": 130,
+    "wt_kg": 45,
+    "diet": "물고기, 크릴, 오징어",
+    "habitat": "남극의 얼음 위와 차가운 바다",
+    "range": [
+      "남극"
+    ],
+    "fact": "아빠 펭귄이 9주 동안 아무것도 먹지 않고 알을 품어요.",
+    "src": [
+      "https://animaldiversity.org/accounts/Aptenodytes_forsteri/",
+      "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/",
+      "https://www.bas.ac.uk/about/antarctica/wildlife/penguins/emperor-penguin/"
+    ],
+    "note": "Measure is standing height (ADW 101-132 cm). Weight: ADW 25-45 kg; Australian Antarctic Division says up to 40 kg at start of breeding. BAS page (9-week incubation) fetched via WebFetch."
+  },
+  {
+    "id": "marineiguana",
+    "ko": "바다이구아나",
+    "sci": "Amblyrhynchus cristatus",
+    "measure": "몸길이(꼬리 포함)",
+    "len_cm": 100,
+    "wt_kg": 1.5,
+    "diet": "해조류(바다풀)",
+    "habitat": "갈라파고스의 바위 바닷가",
+    "range": [
+      "갈라파고스 제도"
+    ],
+    "fact": "바다에 들어가 바다풀을 먹는 세상에 하나뿐인 도마뱀이에요.",
+    "src": [
+      "https://www.galapagos.org/about_galapagos/about-galapagos/biodiversity/reptiles/",
+      "https://www.sealifebase.se/summary/Amblyrhynchus-cristatus.html",
+      "https://animaldiversity.org/accounts/Amblyrhynchus_cristatus/"
+    ],
+    "note": "Size varies a lot by island: SeaLifeBase max 130 cm (males), 60 cm (females), weight 0.5-1.5 kg; 100 cm is an estimate of upper-typical male size."
+  }
+]

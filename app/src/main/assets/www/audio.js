@@ -99,6 +99,10 @@
     correct() { [0, 0.12, 0.24].forEach((at, i) => tone({ type: 'triangle', f0: [783.99, 987.77, 1318.5][i], dur: 0.35, vol: 0.3, at })); },
     wrong() { tone({ type: 'sine', f0: 330, f1: 220, dur: 0.35, vol: 0.3 }); },
     fanfare() { [0, 0.15, 0.3, 0.5].forEach((at, i) => tone({ type: 'square', f0: [523.25, 659.25, 783.99, 1046.5][i], dur: i === 3 ? 0.8 : 0.2, vol: 0.15, at, filter: { f0: 3000 } })); },
+    buzz() { tone({ type: 'sawtooth', f0: 180, f1: 220, dur: 0.7, vol: 0.12, attack: 0.05, filter: { f0: 900 }, vibrato: 30 }); },
+    chirp() { [0, 0.12, 0.24, 0.5, 0.62, 0.74].forEach((at) => tone({ type: 'sine', f0: 4200, f1: 3900, dur: 0.07, vol: 0.12, at })); },
+    cicada() { tone({ type: 'square', f0: 4000, dur: 1.1, vol: 0.05, attack: 0.15, filter: { type: 'bandpass', f0: 4500, q: 4 }, vibrato: 40 }); noise({ dur: 1.1, vol: 0.08, f0: 5000, q: 6, attack: 0.15 }); },
+    blub() { [0, 0.12, 0.22].forEach((at, i) => tone({ type: 'sine', f0: 300 + i * 120, f1: 700 + i * 150, dur: 0.1, vol: 0.25, at })); },
     note(i) { tone({ type: 'triangle', f0: NOTES[i % NOTES.length], dur: 0.4, vol: 0.25 }); },
   };
 

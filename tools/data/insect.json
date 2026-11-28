@@ -1,0 +1,960 @@
+[
+ {
+  "id": "rhinobeetle",
+  "ko": "장수풍뎅이",
+  "sci": "Trypoxylus dichotomus",
+  "measure": "몸길이",
+  "len_cm": 5.3,
+  "diet": "참나무·밤나무 나뭇진",
+  "habitat": "참나무 숲",
+  "range": [
+   "한국",
+   "일본",
+   "중국"
+  ],
+  "fact": "수컷 머리에 사슴뿔처럼 갈라진 커다란 뿔이 있어요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000016991"
+  ],
+  "note": "NIBR still lists it as Allomyrina dichotoma; Trypoxylus dichotomus is the widely used current name. 35~53mm in NIBR (horn length not specified)."
+ },
+ {
+  "id": "stagbeetle",
+  "ko": "넓적사슴벌레",
+  "sci": "Dorcus titanus castanicolor",
+  "measure": "몸길이",
+  "len_cm": 5.0,
+  "diet": "나뭇진, 잘 익은 과일",
+  "habitat": "활엽수 숲",
+  "range": [
+   "한국",
+   "중국",
+   "일본"
+  ],
+  "fact": "몸이 넓적하고 납작해서 넓적사슴벌레라는 이름이 붙었어요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000017614"
+  ],
+  "note": "Name-origin wording is inferred from NIBR's description ('넓고 납작하며'), not stated as etymology. Some authors place it in Serrognathus."
+ },
+ {
+  "id": "hercules",
+  "ko": "헤라클레스장수풍뎅이",
+  "sci": "Dynastes hercules",
+  "measure": "몸길이",
+  "len_cm": 17,
+  "diet": "떨어진 과일",
+  "habitat": "열대 우림",
+  "range": [
+   "중앙아메리카",
+   "남아메리카",
+   "카리브해 섬"
+  ],
+  "fact": "수컷은 몸보다 길 수 있는 뿔로 다른 수컷과 싸워요.",
+  "src": [
+   "https://animaldiversity.org/accounts/Dynastes_hercules/",
+   "https://unsm-ento.unl.edu/Guide/Scarabaeoidea/Scarabaeidae/Dynastinae/Dynastinae-Tribes/Dynastini/Dynastes/D-hercules/Dhercules.html"
+  ],
+  "note": "17cm = large male incl. horn (ADW range 44~180mm; average male 78mm, female 61.8mm). Choose 7.8 if you want an average male."
+ },
+ {
+  "id": "goliath",
+  "ko": "골리앗꽃무지",
+  "sci": "Goliathus goliatus",
+  "measure": "몸길이",
+  "len_cm": 10,
+  "diet": "과일, 나무 수액",
+  "habitat": "숲과 사바나",
+  "range": [
+   "아프리카"
+  ],
+  "fact": "작은 새보다 클 만큼 아주 커다란 딱정벌레예요.",
+  "src": [
+   "https://cincinnatizoo.org/animals-archive/goliath-beetle/",
+   "https://www.museum.zoo.cam.ac.uk/highlights/items/goliath-beetle"
+  ],
+  "note": "Cincinnati Zoo: males 'more than 4 in' (~10cm), 'bigger than some songbirds'. No museum page with an exact mm range was found; encyclopedias give males up to ~11cm."
+ },
+ {
+  "id": "ladybug",
+  "ko": "칠성무당벌레",
+  "sci": "Coccinella septempunctata",
+  "measure": "몸길이",
+  "len_cm": 0.72,
+  "diet": "진딧물",
+  "habitat": "풀밭, 밭",
+  "range": [
+   "한국",
+   "아시아",
+   "유럽"
+  ],
+  "fact": "주홍색 날개에 검은 점이 7개 있어요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000015919"
+  ],
+  "note": ""
+ },
+ {
+  "id": "firefly",
+  "ko": "애반딧불이",
+  "sci": "Aquatica lateralis",
+  "measure": "몸길이",
+  "len_cm": 1.05,
+  "diet": "애벌레: 우렁이·다슬기",
+  "habitat": "논, 습지, 연못, 느린 물길",
+  "range": [
+   "한국",
+   "일본",
+   "러시아"
+  ],
+  "fact": "배 끝 마디에서 반짝반짝 빛을 내요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000017796"
+  ],
+  "note": "NIBR lists it as Luciola lateralis; moved to Aquatica (Fu et al. 2010). Source gives only larval diet; adult diet not stated."
+ },
+ {
+  "id": "jewelbeetle",
+  "ko": "비단벌레",
+  "sci": "Chrysochroa coreana",
+  "measure": "몸길이",
+  "len_cm": 4.0,
+  "diet": "팽나무·느티나무 (먹이나무)",
+  "habitat": "팽나무·느티나무가 있는 숲",
+  "range": [
+   "한국",
+   "일본",
+   "중국"
+  ],
+  "fact": "초록색 몸이 금속처럼 반짝이고 빨간 줄무늬가 두 줄 있어요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000212953"
+  ],
+  "note": "Endangered in Korea. Adult diet not stated explicitly; NIBR names 팽나무·느티나무 as host plants."
+ },
+ {
+  "id": "dungbeetle",
+  "ko": "소똥구리",
+  "sci": "Gymnopleurus mopsus",
+  "measure": "몸길이",
+  "len_cm": 1.6,
+  "diet": "소 같은 초식동물의 똥",
+  "habitat": "목장, 풀밭",
+  "range": [
+   "한국",
+   "중국",
+   "유럽"
+  ],
+  "fact": "똥을 굴려 땅속 굴로 가져가서 알을 낳아요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000212951"
+  ],
+  "note": "NIBR: thought extinct in Korea since the 1970s; range = Palearctic except Japan."
+ },
+ {
+  "id": "longhorn",
+  "ko": "장수하늘소",
+  "sci": "Callipogon relictus",
+  "measure": "몸길이",
+  "len_cm": 12,
+  "diet": "애벌레: 큰 나무 속",
+  "habitat": "큰 나무가 많은 숲",
+  "range": [
+   "한국",
+   "중국",
+   "러시아"
+  ],
+  "fact": "수컷은 사슴뿔처럼 생긴 아주 굵고 긴 큰턱이 있어요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000102871"
+  ],
+  "note": "12cm = male upper (male 85~120mm, female 65~85mm). Endangered/Natural Monument in Korea. Adult diet not stated in source."
+ },
+ {
+  "id": "divingbeetle",
+  "ko": "물방개",
+  "sci": "Cybister chinensis",
+  "measure": "몸길이",
+  "len_cm": 4.0,
+  "diet": "작은 물속 동물",
+  "habitat": "연못, 논",
+  "range": [
+   "한국",
+   "일본",
+   "중국"
+  ],
+  "fact": "수컷 앞다리에는 물건에 착 붙는 빨판이 있어요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000017015"
+  ],
+  "note": "Diet and habitat not stated in the NIBR text (general knowledge: ponds/rice fields; eats small aquatic animals and carrion)."
+ },
+ {
+  "id": "tigerbeetle",
+  "ko": "길앞잡이",
+  "sci": "Cicindela chinensis",
+  "measure": "몸길이",
+  "len_cm": 2.0,
+  "diet": "작은 곤충 (파리, 개미)",
+  "habitat": "산길, 밭 주변 맨땅",
+  "range": [
+   "한국",
+   "중국",
+   "일본"
+  ],
+  "fact": "사람 앞으로 날아가 앉아서 길을 안내하는 것처럼 보여요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000014547",
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/list?contsType=EC&stts=Y&pageNo=1&pageSize=10&ktsn=120000014547",
+   "https://www.honda.co.jp/outdoor/knowledge/adventure/picture-book/hanmyou/"
+  ],
+  "note": "Size not in NIBR; 20mm is from a Japanese field-guide page (Honda, for ssp. japonica) - not an authoritative source. Range from general knowledge."
+ },
+ {
+  "id": "swallowtail",
+  "ko": "호랑나비",
+  "sci": "Papilio xuthus",
+  "measure": "날개 편 길이",
+  "len_cm": 12,
+  "diet": "꽃꿀",
+  "habitat": "산과 들, 귤나무·탱자나무 주변",
+  "range": [
+   "한국",
+   "일본",
+   "중국"
+  ],
+  "fact": "날개 무늬가 호랑이 등 무늬 같아서 호랑나비라고 불러요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/list?contsType=AB&stts=Y&pageNo=1&pageSize=10&ktsn=120000035920"
+  ],
+  "note": "NIBR: wingspan 80~120mm (spring form smaller)."
+ },
+ {
+  "id": "cabbagewhite",
+  "ko": "배추흰나비",
+  "sci": "Pieris rapae",
+  "measure": "날개 편 길이",
+  "len_cm": 6.5,
+  "diet": "꽃꿀",
+  "habitat": "밭, 들판",
+  "range": [
+   "한국",
+   "아시아",
+   "유럽"
+  ],
+  "fact": "애벌레가 배추 같은 채소 잎을 먹고 자라요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000035959"
+  ],
+  "note": "Range simplified; species is widespread across the Northern Hemisphere and introduced elsewhere."
+ },
+ {
+  "id": "monarch",
+  "ko": "제왕나비",
+  "sci": "Danaus plexippus",
+  "measure": "날개 편 길이",
+  "len_cm": 10,
+  "diet": "꽃꿀",
+  "habitat": "들판, 박주가리 풀밭",
+  "range": [
+   "북아메리카",
+   "남아메리카"
+  ],
+  "fact": "추워지면 멕시코까지 아주 먼 길을 날아가서 겨울을 나요.",
+  "src": [
+   "https://www.floridamuseum.ufl.edu/exhibits/butterflies/monarch/",
+   "https://www.fs.usda.gov/wildflowers/pollinators/Monarch_Butterfly/migration/index.shtml",
+   "https://www.fs.usda.gov/wildflowers/pollinators/Monarch_Butterfly/biology/index.shtml"
+  ],
+  "note": "Florida Museum: wingspan 2.5~4.0 in (upper 10.2cm). Migration to Mexico applies to the eastern North American population. Host plant is milkweed (박주가리과)."
+ },
+ {
+  "id": "morpho",
+  "ko": "블루모르포나비",
+  "sci": "Morpho helenor peleides (=Morpho peleides)",
+  "measure": "날개 편 길이",
+  "len_cm": 16.5,
+  "diet": "썩은 과일, 나무 수액",
+  "habitat": "열대 숲",
+  "range": [
+   "멕시코",
+   "중앙아메리카",
+   "남아메리카"
+  ],
+  "fact": "날개가 반짝이는 파란색이고, 꽃 대신 썩은 과일을 먹어요.",
+  "src": [
+   "https://www.floridamuseum.ufl.edu/exhibits/butterflies/blue-morpho/",
+   "https://ask.ifas.ufl.edu/publication/IN1101/pdf"
+  ],
+  "note": "Chose M. peleides (the classic 'blue morpho'). Florida Museum: 5.0~6.5 in; UF/IFAS EENY: 5~8 in (127~203mm) but also cites male average 8.5cm, so sources disagree."
+ },
+ {
+  "id": "machaon",
+  "ko": "산호랑나비",
+  "sci": "Papilio machaon",
+  "measure": "날개 편 길이",
+  "len_cm": 9.5,
+  "diet": "꽃꿀",
+  "habitat": "산지와 풀밭",
+  "range": [
+   "한국",
+   "아시아",
+   "유럽"
+  ],
+  "fact": "호랑나비와 닮았지만 날개 전체가 더 노란빛이에요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000035916"
+  ],
+  "note": "9.5cm = summer form upper (spring form 65~75mm)."
+ },
+ {
+  "id": "chestnuttiger",
+  "ko": "왕나비",
+  "sci": "Parantica sita",
+  "measure": "날개 편 길이",
+  "len_cm": 10.5,
+  "diet": "꽃꿀",
+  "habitat": "제주도 숲과 들",
+  "range": [
+   "한국",
+   "일본",
+   "중국"
+  ],
+  "fact": "먼 거리를 날아다녀서 여름에는 중부 지방에서도 볼 수 있어요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000035845"
+  ],
+  "note": "Breeds on Jeju; summer migrant further north (NIBR)."
+ },
+ {
+  "id": "silkmoth",
+  "ko": "누에나방",
+  "sci": "Bombyx mori",
+  "measure": "날개 편 길이",
+  "len_cm": 4,
+  "diet": "어른은 거의 먹지 않음 (애벌레: 뽕잎)",
+  "habitat": "사람이 기르는 곳 (누에 농가)",
+  "range": [
+   "중국(원산)",
+   "한국",
+   "일본"
+  ],
+  "fact": "사람이 오래 길러 와서 어른 나방은 날지 못해요.",
+  "src": [
+   "https://animaldiversity.org/accounts/Bombyx_mori/"
+  ],
+  "note": "NIBR has no description text for this species. ADW gives 4cm wingspan; other sources say 4~5cm. 'Adults do not eat' is from Britannica (search summary only, page blocked); ADW says they do most eating as larvae."
+ },
+ {
+  "id": "atlasmoth",
+  "ko": "아틀라스나방",
+  "sci": "Attacus atlas",
+  "measure": "날개 편 길이",
+  "len_cm": 27,
+  "diet": "어른은 먹지 않음 (애벌레: 나뭇잎)",
+  "habitat": "열대 숲",
+  "range": [
+   "중국",
+   "인도",
+   "동남아시아"
+  ],
+  "fact": "날개 끝이 뱀 머리처럼 생겨서 적을 놀라게 해요.",
+  "src": [
+   "https://www.nhm.ac.uk/discover/spotlight-the-atlas-moth.html",
+   "https://www.floridamuseum.ufl.edu/mcguire/news/2026/01/creature-corner-the-atlas-moth-attacus-atlas-at-the-mcguire-center"
+  ],
+  "note": "27cm is NHM's 'up to' maximum; typical large specimens 24~26cm."
+ },
+ {
+  "id": "hummingbirdmoth",
+  "ko": "꼬리박각시",
+  "sci": "Macroglossum stellatarum",
+  "measure": "날개 편 길이",
+  "len_cm": 5.8,
+  "diet": "꽃꿀",
+  "habitat": "꽃이 많은 들과 정원",
+  "range": [
+   "한국",
+   "일본",
+   "유럽"
+  ],
+  "fact": "벌새처럼 꽃 앞에 멈춰 날며 긴 대롱으로 꿀을 빨아요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000036355",
+   "https://www.wildlifetrusts.org/node/299"
+  ],
+  "note": "Wildlife Trusts: 5.0~5.8cm; NIBR gives a wider 40~74mm."
+ },
+ {
+  "id": "redskimmer",
+  "ko": "고추잠자리",
+  "sci": "Crocothemis servilia mariannae",
+  "measure": "몸길이",
+  "len_cm": 4.8,
+  "diet": "작은 곤충",
+  "habitat": "연못, 습지, 논",
+  "range": [
+   "한국",
+   "일본",
+   "중국"
+  ],
+  "fact": "다 자란 수컷은 몸이 고추처럼 새빨개요.",
+  "src": [
+   "https://www.cbr.mlit.go.jp/tenjyo/jimusyo/publication/pbl_insect/pdf/040_053.pdf",
+   "https://butterflies.spnl.org/oriental-scarlet-crocothemis-servilia",
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/list?contsType=EC&stts=Y&pageNo=1&pageSize=10&ktsn=120000095489"
+  ],
+  "note": "NIBR's size text (19~22mm) is for the larva, not the adult. 48mm from a Japanese MLIT (gov.) booklet (ショウジョウトンボ); SPNL gives 36~45mm. Adult diet = general knowledge."
+ },
+ {
+  "id": "giantdragonfly",
+  "ko": "장수잠자리",
+  "sci": "Anotogaster sieboldii",
+  "measure": "몸길이",
+  "len_cm": 10,
+  "diet": "날아다니는 곤충",
+  "habitat": "산골짜기 개울",
+  "range": [
+   "한국",
+   "일본",
+   "중국"
+  ],
+  "fact": "우리나라에서 가장 큰 잠자리예요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000079698",
+   "https://www.cbr.mlit.go.jp/tenjyo/jimusyo/publication/pbl_insect/pdf/040_053.pdf"
+  ],
+  "note": "NIBR: 'up to 100mm'; MLIT (オニヤンマ) 95~100mm. Diet and habitat not stated in NIBR text (general knowledge)."
+ },
+ {
+  "id": "emperor",
+  "ko": "왕잠자리",
+  "sci": "Anax parthenope julius",
+  "measure": "몸길이",
+  "len_cm": 7.0,
+  "diet": "날아다니는 곤충",
+  "habitat": "연못, 저수지",
+  "range": [
+   "한국",
+   "일본",
+   "중국"
+  ],
+  "fact": "수컷 배에 예쁜 파란색 무늬가 있어요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000091277",
+   "https://www.cbr.mlit.go.jp/tenjyo/jimusyo/publication/pbl_insect/pdf/040_053.pdf",
+   "https://british-dragonflies.org.uk/species/lesser-emperor/"
+  ],
+  "note": "NIBR says 몸길이 48~54mm, which looks like abdomen length; MLIT (ギンヤンマ) gives 70mm total and British Dragonfly Society 71mm (A. parthenope). Adult diet = general knowledge (NIBR gives larval diet)."
+ },
+ {
+  "id": "whitetailed",
+  "ko": "밀잠자리",
+  "sci": "Orthetrum albistylum",
+  "measure": "몸길이",
+  "len_cm": 5.5,
+  "diet": "작은 곤충",
+  "habitat": "연못, 논, 하천",
+  "range": [
+   "한국",
+   "일본",
+   "중국"
+  ],
+  "fact": "수컷은 몸이 회청색이고 하얀 가루로 덮여 있어요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/list?contsType=AB&stts=Y&pageNo=1&pageSize=10&ktsn=120000037398",
+   "https://www.cbr.mlit.go.jp/tenjyo/jimusyo/publication/pbl_insect/pdf/040_053.pdf"
+  ],
+  "note": "NIBR gives abdomen 32~40mm, hindwing 36~43mm (another NIBR text 23~25mm is the larva). 55mm total is from MLIT for Japanese ssp. speciosum (シオカラトンボ, 50~55mm)."
+ },
+ {
+  "id": "damselfly",
+  "ko": "아시아실잠자리",
+  "sci": "Ischnura asiatica",
+  "measure": "몸길이",
+  "len_cm": 2.9,
+  "diet": "작은 곤충",
+  "habitat": "논, 농수로, 연못",
+  "range": [
+   "한국",
+   "일본",
+   "중국"
+  ],
+  "fact": "우리나라 실잠자리 가운데 가장 흔하게 볼 수 있어요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/list?contsType=AB&stts=Y&pageNo=1&pageSize=10&ktsn=120000037305",
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/list?contsType=EC&stts=Y&pageNo=1&pageSize=10&ktsn=120000037305",
+   "https://www.cbr.mlit.go.jp/tenjyo/jimusyo/publication/pbl_insect/pdf/040_053.pdf"
+  ],
+  "note": "Size from MLIT booklet ('29mm 内外'); NIBR gives no size."
+ },
+ {
+  "id": "demoiselle",
+  "ko": "물잠자리",
+  "sci": "Calopteryx japonica",
+  "measure": "몸길이",
+  "len_cm": 6.2,
+  "diet": "작은 곤충",
+  "habitat": "깨끗한 시냇가",
+  "range": [
+   "한국",
+   "일본",
+   "중국"
+  ],
+  "fact": "앉아 있을 때 날개를 천천히 폈다 접었다 해요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/list?contsType=AB&stts=Y&pageNo=1&pageSize=10&ktsn=120000037280",
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/list?contsType=EC&stts=Y&pageNo=1&pageSize=10&ktsn=120000037280"
+  ],
+  "note": "Size NOT verified from a fetched page: 55~62mm comes from a Hyogo Prefecture red-data entry seen only in a search summary (link now 404). NIBR gives no size."
+ },
+ {
+  "id": "honeybee",
+  "ko": "양봉꿀벌",
+  "sci": "Apis mellifera",
+  "measure": "몸길이",
+  "len_cm": 1.2,
+  "diet": "꽃꿀, 꽃가루",
+  "habitat": "꽃이 많은 들, 양봉 벌통",
+  "range": [
+   "유럽",
+   "아프리카",
+   "전 세계(양봉)"
+  ],
+  "fact": "꽃가루를 옮겨 주어 사람에게 아주 이로운 곤충이에요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000027386"
+  ],
+  "note": "Size = worker (~12mm). Native range (Europe/Africa/W. Asia) is general knowledge, not from the NIBR text."
+ },
+ {
+  "id": "bumblebee",
+  "ko": "호박벌",
+  "sci": "Bombus ignitus",
+  "measure": "몸길이",
+  "len_cm": 2.3,
+  "diet": "꽃꿀, 꽃가루",
+  "habitat": "산과 들",
+  "range": [
+   "한국",
+   "일본",
+   "중국"
+  ],
+  "fact": "여왕벌은 쥐가 파 놓은 땅속 굴에 집을 지어요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000027392"
+  ],
+  "note": "17~23mm (all castes)."
+ },
+ {
+  "id": "hornet",
+  "ko": "장수말벌",
+  "sci": "Vespa mandarinia",
+  "measure": "몸길이",
+  "len_cm": 4.4,
+  "diet": "다른 곤충, 나뭇진",
+  "habitat": "숲, 나무 구멍",
+  "range": [
+   "한국",
+   "일본",
+   "중국"
+  ],
+  "fact": "우리나라 벌 가운데 가장 크고 성질이 사나워요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000031630"
+  ],
+  "note": "4.4cm = queen upper; workers 27~37mm. Diet not stated in NIBR text (general knowledge)."
+ },
+ {
+  "id": "paperwasp",
+  "ko": "왕바다리",
+  "sci": "Polistes rothneyi",
+  "measure": "몸길이",
+  "len_cm": 2.5,
+  "diet": "나비 애벌레 (사냥)",
+  "habitat": "산과 들",
+  "range": [
+   "한국"
+  ],
+  "fact": "나비와 나방의 애벌레를 사냥해요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000123855"
+  ],
+  "note": "NIBR says it hunts butterfly/moth larvae. NIBR treats the Korean form as an endemic subspecies distinct from 제주왕바다리 (P. r. koreanus) - subspecies naming is muddled."
+ },
+ {
+  "id": "blackant",
+  "ko": "곰개미",
+  "sci": "Formica japonica",
+  "measure": "몸길이",
+  "len_cm": 0.6,
+  "diet": "작은 곤충, 단물",
+  "habitat": "건조한 풀밭, 집 주변 공터",
+  "range": [
+   "한국",
+   "일본",
+   "중국"
+  ],
+  "fact": "건조한 풀밭이나 집 주변 빈 땅에 집을 지어요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000029512"
+  ],
+  "note": "0.6cm = worker (4.5~6mm); queen ~13mm. Diet not stated in NIBR text."
+ },
+ {
+  "id": "leafcutter",
+  "ko": "가위개미",
+  "sci": "Atta cephalotes",
+  "measure": "몸길이",
+  "len_cm": 1.4,
+  "diet": "직접 기른 버섯(균류)",
+  "habitat": "열대 숲",
+  "range": [
+   "멕시코",
+   "중앙아메리카",
+   "남아메리카"
+  ],
+  "fact": "잎을 잘라 집으로 가져가서 버섯을 길러 먹어요.",
+  "src": [
+   "https://clacs.ku.edu/leaf-cutter-ant",
+   "https://ielc.libguides.com/sdzg/factsheets/leafcutter-ant/summary"
+  ],
+  "note": "Workers vary a lot (2~14mm per KU page citing Oakland Zoo); males up to 18mm. The cultivated food is a fungus (Leucoagaricus gongylophorus), not a typical mushroom."
+ },
+ {
+  "id": "armyant",
+  "ko": "군대개미",
+  "sci": "Eciton burchellii",
+  "measure": "몸길이",
+  "len_cm": 1.2,
+  "diet": "곤충 등 작은 동물",
+  "habitat": "열대 우림",
+  "range": [
+   "중앙아메리카",
+   "남아메리카"
+  ],
+  "fact": "서로 다리를 붙잡아 몸으로 다리와 임시 집을 만들어요.",
+  "src": [
+   "https://animaldiversity.org/accounts/Eciton_burchellii/"
+  ],
+  "note": "Workers 3~12mm (largest = soldiers)."
+ },
+ {
+  "id": "longheaded",
+  "ko": "방아깨비",
+  "sci": "Acrida cinerea",
+  "measure": "몸길이",
+  "len_cm": 8.2,
+  "diet": "풀잎",
+  "habitat": "풀밭",
+  "range": [
+   "한국",
+   "아시아",
+   "유럽"
+  ],
+  "fact": "날 때 날개를 부딪쳐서 '딱딱딱' 소리를 내요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000037449"
+  ],
+  "note": "8.2cm = female upper (male 45~52mm, female 75~82mm). Diet not stated in NIBR text."
+ },
+ {
+  "id": "ricegrasshopper",
+  "ko": "벼메뚜기",
+  "sci": "Oxya sinuosa",
+  "measure": "몸길이",
+  "len_cm": 4.0,
+  "diet": "벼과 식물",
+  "habitat": "논과 물가 풀밭",
+  "range": [
+   "한국"
+  ],
+  "fact": "논 둘레 풀밭에 아주 많고 벼 같은 풀을 먹어요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000129923"
+  ],
+  "note": "NIBR's official 국명 is 우리벼메뚜기 (Oxya sinuosa Mishchenko, 1951 = O. chinensis sinuosa). 23~40mm measured to wing tip. NIBR gives no range outside Korea."
+ },
+ {
+  "id": "katydid",
+  "ko": "여치",
+  "sci": "Gampsocleis sedakovii obscura",
+  "measure": "몸길이",
+  "len_cm": 3.6,
+  "diet": "작은 곤충",
+  "habitat": "햇볕 잘 드는 풀밭과 덤불",
+  "range": [
+   "한국",
+   "일본",
+   "중국"
+  ],
+  "fact": "다리의 날카로운 가시로 작은 곤충을 잡아먹어요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000037756"
+  ],
+  "note": "30~36mm body; 32~44mm to wing tip."
+ },
+ {
+  "id": "cricket",
+  "ko": "왕귀뚜라미",
+  "sci": "Teleogryllus emma",
+  "measure": "몸길이",
+  "len_cm": 2.6,
+  "diet": "여러 가지 (잡식)",
+  "habitat": "풀밭, 밭",
+  "range": [
+   "한국",
+   "일본",
+   "동남아시아"
+  ],
+  "fact": "눈 위에 하얀 띠가 있어서 눈썹처럼 보여요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000037646"
+  ],
+  "note": ""
+ },
+ {
+  "id": "mantis",
+  "ko": "왕사마귀",
+  "sci": "Tenodera sinensis",
+  "measure": "몸길이",
+  "len_cm": 9.5,
+  "diet": "다른 곤충",
+  "habitat": "들판, 숲 가장자리 풀숲",
+  "range": [
+   "한국",
+   "일본",
+   "중국"
+  ],
+  "fact": "나뭇가지에 커다란 알집을 만들어요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000020913"
+  ],
+  "note": "NIBR: adults July~October."
+ },
+ {
+  "id": "stickinsect",
+  "ko": "대벌레",
+  "sci": "Ramulus mikado",
+  "measure": "몸길이",
+  "len_cm": 10,
+  "diet": "참나무 같은 활엽수 잎",
+  "habitat": "숲속 나무와 풀",
+  "range": [
+   "한국",
+   "일본"
+  ],
+  "fact": "적이 나타나면 다리를 떼어 내고 도망가기도 해요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000226951"
+  ],
+  "note": ""
+ },
+ {
+  "id": "molecricket",
+  "ko": "땅강아지",
+  "sci": "Gryllotalpa orientalis",
+  "measure": "몸길이",
+  "len_cm": 3.0,
+  "diet": "식물 뿌리, 지렁이, 곤충",
+  "habitat": "밭과 잔디밭 땅속",
+  "range": [
+   "한국",
+   "아시아",
+   "유럽"
+  ],
+  "fact": "삽처럼 생긴 앞다리로 땅을 파요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000037663"
+  ],
+  "note": ""
+ },
+ {
+  "id": "cicada",
+  "ko": "참매미",
+  "sci": "Hyalessa fuscata",
+  "measure": "몸길이",
+  "len_cm": 3.6,
+  "diet": "나무 즙",
+  "habitat": "활엽수가 많은 숲과 공원",
+  "range": [
+   "한국",
+   "중국"
+  ],
+  "fact": "수컷만 배에 있는 소리 기관으로 큰 소리를 내며 울어요.",
+  "src": [
+   "https://www.honda.co.jp/outdoor/knowledge/adventure/picture-book/minminzemi/",
+   "https://encykorea.aks.ac.kr/Article/E0017944"
+  ],
+  "note": "NIBR lists 참매미 as Hyalessa maculaticollis and has no description text; H. fuscata is the name now used for the Korean/Chinese population (Japanese pop. = H. maculaticollis). Size 33~36mm is from a Japanese field-guide page (Honda) for H. maculaticollis - not authoritative; Korean pop. may differ slightly. Singing fact from Encyclopedia of Korean Culture (general cicada text)."
+ },
+ {
+  "id": "blackcicada",
+  "ko": "말매미",
+  "sci": "Cryptotympana atrata",
+  "measure": "몸길이",
+  "len_cm": 4.4,
+  "diet": "나무 즙",
+  "habitat": "플라타너스·버드나무 가로수, 낮은 들",
+  "range": [
+   "한국",
+   "중국"
+  ],
+  "fact": "우리나라 매미 가운데 가장 크고 '짜르르르' 하고 시끄럽게 울어요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000025528"
+  ],
+  "note": "44mm body; ~65mm to wing tip. Diet = general knowledge (NIBR doesn't state it)."
+ },
+ {
+  "id": "waterstrider",
+  "ko": "소금쟁이",
+  "sci": "Aquarius paludum",
+  "measure": "몸길이",
+  "len_cm": 1.6,
+  "diet": "물에 떨어진 곤충의 체액",
+  "habitat": "연못, 느리게 흐르는 개울",
+  "range": [
+   "한국",
+   "아시아",
+   "유럽"
+  ],
+  "fact": "긴 다리로 물 위를 미끄러지듯 다녀요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000025982"
+  ],
+  "note": "1.6cm = female upper (male 11~14mm, female 13~16mm)."
+ },
+ {
+  "id": "giantwaterbug",
+  "ko": "물장군",
+  "sci": "Kirkaldyia deyrolli",
+  "measure": "몸길이",
+  "len_cm": 7.0,
+  "diet": "작은 물고기, 올챙이",
+  "habitat": "습지, 연못",
+  "range": [
+   "한국",
+   "일본",
+   "중국"
+  ],
+  "fact": "엄마가 낳은 알을 아빠가 지켜 줘요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000525839"
+  ],
+  "note": "Endangered in Korea."
+ },
+ {
+  "id": "waterscorpion",
+  "ko": "장구애비",
+  "sci": "Laccotrephes japonensis",
+  "measure": "몸길이",
+  "len_cm": 3.8,
+  "diet": "작은 물고기, 올챙이",
+  "habitat": "연못, 논",
+  "range": [
+   "한국",
+   "일본",
+   "중국"
+  ],
+  "fact": "배 끝의 긴 숨관을 물 밖으로 내밀어 숨을 쉬어요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000026680"
+  ],
+  "note": "30~38mm excluding the breathing tube. Habitat 'pond/rice field' is general knowledge; NIBR says it lives in water nationwide."
+ },
+ {
+  "id": "mosquito",
+  "ko": "흰줄숲모기",
+  "sci": "Aedes albopictus",
+  "measure": "몸길이",
+  "len_cm": 0.6,
+  "diet": "암컷: 동물 피 / 수컷: 꽃꿀",
+  "habitat": "물이 고인 그릇·폐타이어 주변 그늘진 풀숲",
+  "range": [
+   "한국",
+   "동아시아",
+   "전 세계"
+  ],
+  "fact": "검은 몸에 하얀 줄무늬가 있고 낮에 사람을 물어요.",
+  "src": [
+   "https://ask.ifas.ufl.edu/publication/IN594/pdf"
+  ],
+  "note": "UF/IFAS: 2.0~10.0mm, males ~20% smaller; ~6mm average is from Ohio State Extension (search summary only). Used 0.6 instead of the 1.0 upper bound so it isn't larger than the house fly. NIBR has no description text."
+ },
+ {
+  "id": "mayfly",
+  "ko": "무늬하루살이",
+  "sci": "Ephemera strigata",
+  "measure": "몸길이",
+  "len_cm": 2.2,
+  "diet": "어른은 먹지 않음 (애벌레: 모래 속 부식질)",
+  "habitat": "하천 중·상류 모래 바닥",
+  "range": [
+   "한국",
+   "일본",
+   "러시아"
+  ],
+  "fact": "애벌레는 냇물 바닥 모래에 굴을 파고 살아요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000023937"
+  ],
+  "note": "'Adults do not feed' is general mayfly knowledge, not in the NIBR text."
+ },
+ {
+  "id": "shieldbug",
+  "ko": "홍줄노린재",
+  "sci": "Graphosoma rubrolineatum",
+  "measure": "몸길이",
+  "len_cm": 1.2,
+  "diet": "파·양파·벼과 식물의 즙",
+  "habitat": "풀밭, 밭",
+  "range": [
+   "한국",
+   "일본",
+   "중국"
+  ],
+  "fact": "몸 전체에 빨간 세로 줄무늬가 있어요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/list?contsType=AB&stts=Y&pageNo=1&pageSize=10&ktsn=120000026769",
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/list?contsType=EC&stts=Y&pageNo=1&pageSize=10&ktsn=120000026769"
+  ],
+  "note": "Size NOT verified: NIBR gives no size; ~9~12mm is a best estimate. NIBR spells it 'rubrolinneatum'. NIBR lists 벼과 plants/onion/green onion as hosts (it is also well known on carrot-family flowers)."
+ },
+ {
+  "id": "housefly",
+  "ko": "집파리",
+  "sci": "Musca domestica",
+  "measure": "몸길이",
+  "len_cm": 0.7,
+  "diet": "음식 찌꺼기·똥 같은 액체",
+  "habitat": "사람 사는 곳, 축사 주변",
+  "range": [
+   "전 세계"
+  ],
+  "fact": "스펀지처럼 생긴 입으로 먹이를 빨아 먹어요.",
+  "src": [
+   "https://entnemdept.ufl.edu/projex/gallery/dl/Beneficial_Arthropods_Parasitoids/TEXT/DIP_House_fly_Musca_domestica.html"
+  ],
+  "note": "UF: adults 6~7mm with sponging mouthparts. Adult diet wording is general knowledge (UF lists breeding sites: manure, kitchen waste)."
+ },
+ {
+  "id": "hoverfly",
+  "ko": "호리꽃등에",
+  "sci": "Episyrphus balteatus",
+  "measure": "몸길이",
+  "len_cm": 1.1,
+  "diet": "꽃꿀, 꽃가루 (애벌레: 진딧물)",
+  "habitat": "꽃이 많은 들과 밭",
+  "range": [
+   "한국",
+   "아시아",
+   "유럽"
+  ],
+  "fact": "벌처럼 노랗고 검은 줄무늬가 있지만 사실은 파리 무리예요.",
+  "src": [
+   "https://species.nibr.go.kr/gwsvc/digital/api/v1/public/bisp-conts/get-cn-data/120000022986"
+  ],
+  "note": "NIBR says it preys on aphids (it is the larva that eats aphids); adult nectar/pollen diet is general knowledge."
+ }
+]

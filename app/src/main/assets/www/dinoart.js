@@ -17,6 +17,20 @@
     red: ['#a14d3e', '#5c2519', '#ecc6aa'],
     black: ['#3b3f48', '#16181d', '#8d93a0'],
     ginger: ['#c06a30', '#7a3c16', '#f4e2c8'],
+    gloss: ['#5a3a22', '#24150a', '#8a6a4a'],
+    ink: ['#2c2c30', '#0e0e10', '#6a6a72'],
+    yellow: ['#e8b923', '#9a6e08', '#fbe69a'],
+    orange: ['#e8792a', '#93400c', '#f9c28e'],
+    scarlet: ['#d8402e', '#7e1a10', '#f4a090'],
+    metal: ['#2f9a6a', '#0f4a32', '#9ee0b8'],
+    white: ['#f2f0ea', '#b8b4a8', '#ffffff'],
+    sky: ['#4d9fe0', '#1d4f8a', '#cfe6fa'],
+    navy: ['#2d4f7a', '#13263f', '#c7d6e6'],
+    pink: ['#ef8fa8', '#a8445e', '#fbd9e2'],
+    mint: ['#6cc9b0', '#2a7a66', '#d6f3ea'],
+    purple: ['#8a5ec0', '#462a6e', '#dccaf0'],
+    silver: ['#a9b6c2', '#5a6876', '#eef2f5'],
+    lime: ['#8cc63f', '#4a7a14', '#e2f2c4'],
   };
   function hex(c) { c = c.replace('#', ''); if (c.length === 3) c = c.split('').map(x => x + x).join(''); return [0, 2, 4].map(i => parseInt(c.substr(i, 2), 16)); }
   function mix(a, b, t) { const A = hex(a), B = hex(b); return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * t).toString(16).padStart(2, '0')).join(''); }
@@ -56,7 +70,7 @@
       const fill = isFar ? `url(#${id}f)` : kind === 'limb' ? `url(#${id}l)` : kind === 'acc' ? `url(#${id}a)` : kind === 'bone' ? `url(#${id}k)` : `url(#${id}b)`;
       let s = `<path d="${d}" fill="${fill}" stroke="${line}" stroke-width="2.6" stroke-linejoin="round" ${extra}/>`;
       if (kind === 'acc' || kind === 'bone') return s + `<path d="${d}" fill="url(#${id}s)"/>`;
-      s += `<path d="${d}" fill="url(#${id}${feather ? 'w' : 't'})"/>`;
+      if (!opt.smooth) s += `<path d="${d}" fill="url(#${id}${feather ? 'w' : 't'})"/>`;
       const showPat = hasPat && !isFar && kind !== 'limb' && (pat !== 'tailbands' || kind === 'tail');
       if (showPat) s += `<path d="${d}" fill="url(#${id}p)" opacity="${pat === 'mottle' ? .35 : .5}" mask="url(#${id}q)"/>`;
       s += `<path d="${d}" fill="url(#${id}s)"/>`;
