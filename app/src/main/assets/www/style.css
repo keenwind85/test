@@ -261,3 +261,77 @@ button { font-family: inherit; color: inherit; cursor: pointer; }
 @media (prefers-reduced-motion: reduce) {
   .cloud, .spin, .wave, .fern, .flower { animation: none; }
 }
+
+/* ===== 김레오를 위한 공룡책 (v2) ===== */
+:root { --fs: clamp(15px, min(1.75vw, 2.9vh), 23px); }
+#dots { display: none; }
+#progress {
+  position: fixed; top: 12px; left: 14px; z-index: 20; background: #fff; border: 4px solid var(--ink);
+  border-radius: 999px; padding: 8px 16px; font-size: clamp(15px, 1.8vw, 22px); box-shadow: 0 4px 0 rgba(0,0,0,.2);
+}
+.bigemoji { font-size: clamp(34px, 5vw, 60px); line-height: 1.1; }
+.story.small { font-size: calc(var(--fs) * .88); opacity: .85; }
+.btnrow.left { justify-content: flex-start; }
+.credit { font-size: clamp(10px, 1.1vw, 13px); opacity: .55; }
+.badge .name { font-family: sans-serif; font-size: clamp(10px, 1.1vw, 14px); }
+.chip { font-size: clamp(11px, 1.2vw, 16px); }
+
+.mapgrid {
+  position: absolute; inset: 74px 20px 14px; display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(2, 1fr); gap: 12px;
+}
+.catcard {
+  background: #fffdf6; border: 4px solid var(--ink); border-radius: 22px; box-shadow: 0 6px 0 rgba(0,0,0,.2);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 6px; min-height: 0;
+  border-top: 12px solid var(--cc); animation: bubbleIn .4s cubic-bezier(.3,1.5,.5,1) both;
+}
+.catcard:nth-child(2) { animation-delay: .04s } .catcard:nth-child(3) { animation-delay: .08s } .catcard:nth-child(4) { animation-delay: .12s }
+.catcard:nth-child(5) { animation-delay: .16s } .catcard:nth-child(6) { animation-delay: .2s } .catcard:nth-child(7) { animation-delay: .24s } .catcard:nth-child(8) { animation-delay: .28s }
+.catcard .mini { width: 100%; flex: 1 1 auto; min-height: 0; }
+.catcard b { font-weight: normal; font-size: clamp(15px, 2vw, 24px); }
+.catcard small { font-size: clamp(12px, 1.4vw, 17px); color: #e8590c; }
+.catcard:active { transform: translateY(3px); box-shadow: 0 2px 0 rgba(0,0,0,.2); }
+
+.endgrid { position: absolute; inset: 74px 90px 14px; display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 8px; align-content: center; overflow: auto; }
+.ecard { background: #fff; border: 3px solid var(--ink); border-radius: 16px; padding: 4px; display: flex; flex-direction: column; align-items: center; font-size: clamp(12px, 1.4vw, 16px); }
+.ecard .mini { width: 100%; height: 64px; }
+.ecard.locked .mini, .card.locked .mini { filter: brightness(0) opacity(.2); }
+
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin-bottom: 10px; }
+.tab { border: 3px solid var(--ink); border-radius: 999px; background: #fff; padding: 4px 12px; font-size: clamp(13px, 1.5vw, 18px); }
+.tab.on { background: var(--cc); color: #fff; text-shadow: 0 1px 0 rgba(0,0,0,.4); }
+.tab small { opacity: .8; }
+.book { width: min(94vw, 1100px); }
+.book h2 small { font-size: .6em; opacity: .7; }
+.grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+.card .mini { height: 80px; }
+.card { cursor: pointer; }
+
+/* 몸짓 */
+.jaw, .wing { transform-box: fill-box; }
+.t-thero .head { transform-origin: 8% 95%; }
+.t-thero .jaw { transform-origin: 6% 20%; }
+.t-small .head { transform-origin: 10% 95%; }
+.t-cera .head { transform-origin: 20% 80%; }
+.t-stego .head { transform-origin: 0% 20%; }
+.t-anky .head { transform-origin: 0% 50%; }
+.t-orni .head { transform-origin: 5% 95%; }
+.t-pachy .head { transform-origin: 10% 95%; }
+.t-sauro .tail, .t-thero .tail, .t-small .tail, .t-cera .tail, .t-stego .tail, .t-anky .tail, .t-orni .tail, .t-pachy .tail { transform-origin: 100% 30%; }
+.wing { transform-origin: 10% 10%; }
+.a-jaw { animation: jaw 1s ease-in-out; }
+@keyframes jaw { 0%,100% { transform: none; } 20%,80% { transform: rotate(16deg); } }
+.a-raise { animation: raise 1.6s ease-in-out; }
+@keyframes raise { 0%,100% { transform: none; } 35%,65% { transform: rotate(-9deg); } }
+.a-charge { animation: charge .9s ease-in-out; }
+@keyframes charge { 0%,100% { transform: none; } 30% { transform: rotate(10deg) translateX(-6px); } 55% { transform: rotate(-6deg) translateX(16px); } }
+.a-flap { animation: flap .9s ease-in-out; }
+@keyframes flap { 0%,100% { transform: none; } 20%,60% { transform: rotate(-35deg); } 40%,80% { transform: rotate(10deg); } }
+.a-butt { animation: butt .9s ease-in-out; }
+@keyframes butt { 0%,100% { transform: none; } 30% { transform: translateX(-20px) rotate(-3deg); } 55% { transform: translateX(34px) rotate(6deg); } }
+.cards { padding: 74px 100px 16px; }
+
+.badge .nick.long { font-size: clamp(14px, 1.7vw, 22px); word-break: keep-all; }
+
+.endgrid { display: flex; flex-wrap: wrap; justify-content: center; align-content: center; }
+.ecard { width: 124px; }
+.toast { top: auto; bottom: calc(var(--ph) + 14px); }
